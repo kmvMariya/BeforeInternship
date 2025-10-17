@@ -1,0 +1,24 @@
+"""
+Description of JSON sources used in the project.
+Each JSON file is briefly explained below: what data it contains, where it was obtained from, and for what purpose.
+"""
+
+File: agents.json
+Source: Created manually for development and testing purposes.
+Purpose: Used to populate the Agent and AgentProfile models in PostgreSQL during development.
+Description:
+    The file contains 5 agent records with the following fields:
+        - unique_id
+        - agent_id
+        - name
+        - email
+        - country
+        - city
+        - status
+        - agent_is_active
+        - agent_specialties
+        - agent_languages
+Notes:
+    This dataset imitates real agent data used in a CRM or property listing system.
+    It is not taken from any public API.
+

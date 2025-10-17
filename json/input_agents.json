@@ -1,0 +1,65 @@
+"""
+Example JSON structure for agents
+"""
+[
+  {
+    "unique_id": "AG001",
+    "agent_id": "A-1001",
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "country": "USA",
+    "city": "New York",
+    "status": "New",
+    "agent_is_active": true,
+    "agent_specialties": ["Residential", "Luxury Homes"],
+    "agent_languages": ["English", "Spanish"]
+  },
+  {
+    "unique_id": "AG002",
+    "agent_id": "A-1002",
+    "name": "Bob Smith",
+    "email": "bob.smith@example.com",
+    "country": "Canada",
+    "city": "Toronto",
+    "status": "New",
+    "agent_is_active": false,
+    "agent_specialties": ["Commercial", "Office Space"],
+    "agent_languages": ["English", "French"]
+  },
+  {
+    "unique_id": "AG003",
+    "agent_id": "A-1003",
+    "name": "Carla Rossi",
+    "email": "carla.rossi@example.com",
+    "country": "Italy",
+    "city": "Rome",
+    "status": "New",
+    "agent_is_active": true,
+    "agent_specialties": ["Apartments", "Historic Properties"],
+    "agent_languages": ["Italian", "English"]
+  },
+  {
+    "unique_id": "AG004",
+    "agent_id": "A-1004",
+    "name": "David Lee",
+    "email": "david.lee@example.com",
+    "country": "South Korea",
+    "city": "Seoul",
+    "status": "New",
+    "agent_is_active": false,
+    "agent_specialties": ["Condos", "New Development"],
+    "agent_languages": ["Korean", "English"]
+  },
+  {
+    "unique_id": "AG005",
+    "agent_id": "A-1005",
+    "name": "Emma Muller",
+    "email": "emma.muller@example.com",
+    "country": "Germany",
+    "city": "Berlin",
+    "status": "New",
+    "agent_is_active": true,
+    "agent_specialties": ["Luxury Homes", "Investment"],
+    "agent_languages": ["German", "English"]
+  }
+]

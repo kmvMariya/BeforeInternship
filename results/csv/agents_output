@@ -1,0 +1,5 @@
+17,AG001,A-1001,Alice Johnson,alice.johnson@example.com,USA,New York,New,t,"{Residential,'"Luxury Homes'"}","{English,Spanish}"
+18,AG002,A-1002,Bob Smith,bob.smith@example.com,Canada,Toronto,New,f,"{Commercial,'"Office Space'"}","{English,French}"
+19,AG003,A-1003,Carla Rossi,carla.rossi@example.com,Italy,Rome,New,t,"{Apartments,'"Historic Properties'"}","{Italian,English}"
+20,AG004,A-1004,David Lee,david.lee@example.com,South Korea,Seoul,New,f,"{Condos,'"New Development'"}","{Korean,English}"
+21,AG005,A-1005,Emma Muller,emma.muller@example.com,Germany,Berlin,New,t,"{'"Luxury Homes'",Investment}","{German,English}"

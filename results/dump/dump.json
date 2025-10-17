@@ -1,0 +1,77 @@
+"""
+This CSV file contains a list of agents and their profiles
+Data dump from the parser_app database
+""
+
+[
+    {
+        "agent_name": "Alice Johnson",
+        "email": "alice.johnson@example.com",
+        "country": "USA",
+        "city": "New York",
+        "status": "New",
+        "is_active": true,
+        "specialties": "Residential, Luxury Homes",
+        "languages": "English, Spanish",
+        "sales_all_time": 6,
+        "sales_last_year": 6,
+        "min_price_3y": 30259,
+        "max_price_3y": 64024
+    },
+    {
+        "agent_name": "Bob Smith",
+        "email": "bob.smith@example.com",
+        "country": "Canada",
+        "city": "Toronto",
+        "status": "New",
+        "is_active": false,
+        "specialties": "Commercial, Office Space",
+        "languages": "English, French",
+        "sales_all_time": 14,
+        "sales_last_year": 4,
+        "min_price_3y": 49391,
+        "max_price_3y": 173246
+    },
+    {
+        "agent_name": "Carla Rossi",
+        "email": "carla.rossi@example.com",
+        "country": "Italy",
+        "city": "Rome",
+        "status": "New",
+        "is_active": true,
+        "specialties": "Apartments, Historic Properties",
+        "languages": "Italian, English",
+        "sales_all_time": 38,
+        "sales_last_year": 1,
+        "min_price_3y": 38988,
+        "max_price_3y": 179407
+    },
+    {
+        "agent_name": "David Lee",
+        "email": "david.lee@example.com",
+        "country": "South Korea",
+        "city": "Seoul",
+        "status": "New",
+        "is_active": false,
+        "specialties": "Condos, New Development",
+        "languages": "Korean, English",
+        "sales_all_time": 15,
+        "sales_last_year": 2,
+        "min_price_3y": 43129,
+        "max_price_3y": 196832
+    },
+    {
+        "agent_name": "Emma Muller",
+        "email": "emma.muller@example.com",
+        "country": "Germany",
+        "city": "Berlin",
+        "status": "New",
+        "is_active": true,
+        "specialties": "Luxury Homes, Investment",
+        "languages": "German, English",
+        "sales_all_time": 15,
+        "sales_last_year": 8,
+        "min_price_3y": 29785,
+        "max_price_3y": 73108
+    }
+]
